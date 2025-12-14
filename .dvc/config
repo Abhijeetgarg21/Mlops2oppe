@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = gs://mlopsoppe2-pract
+    credentialpath = ../utility-chimera-473705-p0-d61e35d03b91.json
